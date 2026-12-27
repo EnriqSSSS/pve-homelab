@@ -1,0 +1,16 @@
+{
+  "files.exclude": {
+    "**/.terraform": true,
+    "**/terraform.tfstate": true,
+    "**/terraform.tfstate.*": true,
+    "**/crash.log": true,
+    "**/crash.*.log": true,
+    "**/*.tfplan*": true,
+    "**/terraform_context.txt": true
+  },
+  "search.exclude": {
+    "**/.terraform": true,
+    "**/terraform.tfstate*": true,
+    "**/terraform_context.txt": true
+  }
+}
