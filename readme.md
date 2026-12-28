@@ -33,3 +33,4 @@ terraform plan
 terraform apply
 
 ```
+![Showcase](./showcase.gif)
